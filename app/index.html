@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NusaLens — Indonesia in Numbers</title>
+  <meta name="description" content="Indonesia's population, economy, prices, jobs, poverty and human development — 24 real indicators from BPS, Statistics Indonesia, free to explore.">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230b5563'/%3E%3Ctext x='32' y='44' font-size='36' font-family='Georgia,serif' font-weight='bold' fill='%23f4a259' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#/">Nusa<em>Lens</em></a>
+      <nav class="top" aria-label="Main navigation">
+        <a href="#/" data-route="">Overview</a>
+        <a href="#/topic/population" data-route="topic">Population</a>
+        <a href="#/topic/economy" data-route="topic">Economy</a>
+        <a href="#/topic/prices" data-route="topic">Prices</a>
+        <a href="#/topic/labour" data-route="topic">Labour</a>
+        <a href="#/topic/poverty" data-route="topic">Poverty</a>
+        <a href="#/topic/human" data-route="topic">Human Dev.</a>
+        <a href="#/indicators" data-route="indicators">All indicators</a>
+        <a href="#/sources" data-route="sources">Sources</a>
+      </nav>
+      <span class="tag">BPS · Updated Nov 2026</span>
+    </div>
+  </header>
+
+  <main id="app" aria-live="polite"></main>
+
+  <footer class="site">
+    <div class="inner">
+      <p><strong>NusaLens — Indonesia in Numbers.</strong> An independent presentation of
+      public statistics. All figures: BPS — Statistics Indonesia, with one population
+      count from the Dukcapil civil registry. This site is not affiliated with BPS.</p>
+      <p>Built as a static site: no network requests, no tracking, no cookies.
+      Figures are shown exactly as published.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
